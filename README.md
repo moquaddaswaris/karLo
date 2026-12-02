@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="public/logo.png" alt="KarLo logo" width="84" height="84" />
+</p>
+
 # KarLo
 
 An open-source glassmorphism task planner built with React, Vite, and Tailwind CSS.

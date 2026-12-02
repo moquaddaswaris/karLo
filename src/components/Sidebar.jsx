@@ -190,24 +190,14 @@ function Sidebar({
           className="nav-drawer-sheet flex flex-col py-4 pr-3"
         >
           <div className="flex items-center justify-between pl-5 pr-2 pb-4">
-            <div className="flex items-center gap-2.5">
-              <span
-                className="glass-pill inline-flex size-8 items-center justify-center rounded-xl"
-                aria-hidden="true"
-              >
-                <svg
-                  viewBox="0 0 24 24"
-                  className="size-4"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2.2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  style={{ color: "var(--accent)" }}
-                >
-                  <polyline points="20 6 9 17 4 12" />
-                </svg>
-              </span>
+            <div className="flex items-center gap-2">
+              <img
+                src="/logo.png"
+                alt=""
+                width="48"
+                height="48"
+                className="size-12 shrink-0 object-contain"
+              />
               <span className="text-lg font-semibold tracking-tight">KarLo</span>
             </div>
 
