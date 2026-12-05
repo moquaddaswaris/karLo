@@ -39,13 +39,13 @@ function Header({
             </svg>
           </button>
 
-          <div className="flex items-center gap-2 pr-2">
+          <div className="flex items-center gap-2.5 pr-2">
             <img
-              src="/logo.png"
+              src="/logo.svg"
               alt=""
-              width="48"
-              height="48"
-              className="size-12 shrink-0 object-contain"
+              width="36"
+              height="36"
+              className="size-9 shrink-0 rounded-xl object-contain"
             />
             <span className="text-lg font-semibold tracking-tight">KarLo</span>
           </div>

@@ -190,13 +190,13 @@ function Sidebar({
           className="nav-drawer-sheet flex flex-col py-4 pr-3"
         >
           <div className="flex items-center justify-between pl-5 pr-2 pb-4">
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2.5">
               <img
-                src="/logo.png"
+                src="/logo.svg"
                 alt=""
-                width="48"
-                height="48"
-                className="size-12 shrink-0 object-contain"
+                width="36"
+                height="36"
+                className="size-9 shrink-0 rounded-xl object-contain"
               />
               <span className="text-lg font-semibold tracking-tight">KarLo</span>
             </div>
